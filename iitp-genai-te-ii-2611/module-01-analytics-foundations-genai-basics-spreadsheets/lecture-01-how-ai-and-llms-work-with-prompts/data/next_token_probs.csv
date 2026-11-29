@@ -1,0 +1,67 @@
+kind,text_so_far,temperature,rank,token,probability
+context,The flight to Goa was,1.0,1, delayed,0.1902
+context,The flight to Goa was,1.0,2, a,0.0782
+context,The flight to Goa was,1.0,3, scheduled,0.0489
+context,The flight to Goa was,1.0,4, cancelled,0.0316
+context,The flight to Goa was,1.0,5, the,0.0305
+context,The flight to Goa was,1.0,6, an,0.0233
+context,"Due to heavy rain, the flight to Goa was",1.0,1, delayed,0.7473
+context,"Due to heavy rain, the flight to Goa was",1.0,2, cancelled,0.0565
+context,"Due to heavy rain, the flight to Goa was",1.0,3, canceled,0.0326
+context,"Due to heavy rain, the flight to Goa was",1.0,4, postponed,0.0169
+context,"Due to heavy rain, the flight to Goa was",1.0,5, diverted,0.0132
+context,"Due to heavy rain, the flight to Goa was",1.0,6, halted,0.0105
+temperature,The flight to Goa was,0.5,1, delayed,0.7358
+temperature,The flight to Goa was,0.5,2, a,0.1244
+temperature,The flight to Goa was,0.5,3, scheduled,0.0487
+temperature,The flight to Goa was,0.5,4, cancelled,0.0203
+temperature,The flight to Goa was,0.5,5, the,0.0189
+temperature,The flight to Goa was,0.5,6, an,0.0110
+temperature,The flight to Goa was,1.0,1, delayed,0.1902
+temperature,The flight to Goa was,1.0,2, a,0.0782
+temperature,The flight to Goa was,1.0,3, scheduled,0.0489
+temperature,The flight to Goa was,1.0,4, cancelled,0.0316
+temperature,The flight to Goa was,1.0,5, the,0.0305
+temperature,The flight to Goa was,1.0,6, an,0.0233
+temperature,The flight to Goa was,1.5,1, delayed,0.0369
+temperature,The flight to Goa was,1.5,2, a,0.0204
+temperature,The flight to Goa was,1.5,3, scheduled,0.0149
+temperature,The flight to Goa was,1.5,4, cancelled,0.0112
+temperature,The flight to Goa was,1.5,5, the,0.0109
+temperature,The flight to Goa was,1.5,6, an,0.0091
+facts,The Taj Mahal was built in,1.0,1, 18,0.1619
+facts,The Taj Mahal was built in,1.0,2, the,0.0916
+facts,The Taj Mahal was built in,1.0,3, 17,0.0356
+facts,The Taj Mahal was built in,1.0,4, a,0.0176
+facts,The Taj Mahal was built in,1.0,5, 16,0.0167
+facts,The Taj Mahal was built in,1.0,6, 1912,0.0129
+facts,The Gateway of India was built in,1.0,1, 18,0.1145
+facts,The Gateway of India was built in,1.0,2, the,0.0827
+facts,The Gateway of India was built in,1.0,3, 17,0.0304
+facts,The Gateway of India was built in,1.0,4, 1947,0.0166
+facts,The Gateway of India was built in,1.0,5, 16,0.0159
+facts,The Gateway of India was built in,1.0,6, 1971,0.0112
+facts,The cancellation fee for a Zorvania Express ticket is,1.0,1, $,0.6055
+facts,The cancellation fee for a Zorvania Express ticket is,1.0,2, £,0.0387
+facts,The cancellation fee for a Zorvania Express ticket is,1.0,3, €,0.0138
+facts,The cancellation fee for a Zorvania Express ticket is,1.0,4, only,0.0113
+facts,The cancellation fee for a Zorvania Express ticket is,1.0,5, about,0.0104
+facts,The cancellation fee for a Zorvania Express ticket is,1.0,6, Rs,0.0103
+loop,The flight to Goa was,1.0,1, delayed,0.1902
+loop,The flight to Goa was,1.0,2, a,0.0782
+loop,The flight to Goa was,1.0,3, scheduled,0.0489
+loop,The flight to Goa was delayed,1.0,1, by,0.3655
+loop,The flight to Goa was delayed,1.0,2, for,0.1598
+loop,The flight to Goa was delayed,1.0,3, because,0.0393
+loop,The flight to Goa was delayed by,1.0,1, a,0.0946
+loop,The flight to Goa was delayed by,1.0,2, two,0.0640
+loop,The flight to Goa was delayed by,1.0,3, several,0.0614
+loop,The flight to Goa was delayed by a,1.0,1, few,0.1042
+loop,The flight to Goa was delayed by a,1.0,2, number,0.0325
+loop,The flight to Goa was delayed by a,1.0,3, couple,0.0285
+loop,The flight to Goa was delayed by a few,1.0,1, hours,0.5630
+loop,The flight to Goa was delayed by a few,1.0,2, days,0.1797
+loop,The flight to Goa was delayed by a few,1.0,3, minutes,0.1548
+loop,The flight to Goa was delayed by a few hours,1.0,1,",",0.1423
+loop,The flight to Goa was delayed by a few hours,1.0,2, due,0.1372
+loop,The flight to Goa was delayed by a few hours,1.0,3,.,0.1299

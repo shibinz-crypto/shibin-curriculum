@@ -1,0 +1,21 @@
+kind,prompt,temperature,seed,output
+100_next_tokens,The flight to Goa was,0.5,7,different=8; ' delayed'=77; ' a'=12; ' scheduled'=5
+100_next_tokens,The flight to Goa was,1.0,7,different=62; ' delayed'=18; ' a'=8; ' scheduled'=3
+100_next_tokens,The flight to Goa was,1.5,7,different=92; ' delayed'=4; ' a'=3; ' staged'=2
+sampled,The flight to Goa was,0.5,0,The flight to Goa was delayed by two hours and was
+sampled,The flight to Goa was,0.5,1,The flight to Goa was delayed for more than an hour
+sampled,The flight to Goa was,0.5,3,"The flight to Goa was delayed by a few hours,"
+sampled,The flight to Goa was,0.5,4,"The flight to Goa was delayed by two days.
+"
+sampled,The flight to Goa was,1.0,0,The flight to Goa was marred by delays and re
+sampled,The flight to Goa was,1.0,1,The flight to Goa was cancelled in India due to a
+sampled,The flight to Goa was,1.0,3,The flight to Goa was augmented by flight operations in the
+sampled,The flight to Goa was,1.0,4,The flight to Goa was delayed because of the Indian Army
+sampled,The flight to Goa was,1.5,0,The flight to Goa was marred by weather contributing heavily
+sampled,The flight to Goa was,1.5,1,The flight to Goa was hard in 1974​—she
+sampled,The flight to Goa was,1.5,3,"The flight to Goa was augmented117 Ribni seed
+"
+sampled,The flight to Goa was,1.5,4,The flight to Goa was delayed through 90 seconds to opt
+most_likely,The Taj Mahal was built in,,,The Taj Mahal was built in 1894 and was the first Taj Mahal in the world
+most_likely,The Gateway of India was built in,,,The Gateway of India was built in 1868 and was the first of its kind in the world. It was built in the heart of the city
+most_likely,The cancellation fee for a Zorvania Express ticket is,,,The cancellation fee for a Zorvania Express ticket is $50.
