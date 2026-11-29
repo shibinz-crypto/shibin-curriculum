@@ -1,0 +1,69 @@
+tokenizer,text,position,token,token_id
+o200k_base,Book my flight to Goa.,1,Book,6904
+o200k_base,Book my flight to Goa.,2, my,922
+o200k_base,Book my flight to Goa.,3, flight,15243
+o200k_base,Book my flight to Goa.,4, to,316
+o200k_base,Book my flight to Goa.,5, Goa,117162
+o200k_base,Book my flight to Goa.,6,.,13
+gpt2,Book my flight to Goa.,1,Book,10482
+gpt2,Book my flight to Goa.,2, my,616
+gpt2,Book my flight to Goa.,3, flight,5474
+gpt2,Book my flight to Goa.,4, to,284
+gpt2,Book my flight to Goa.,5, Go,1514
+gpt2,Book my flight to Goa.,6,a,64
+gpt2,Book my flight to Goa.,7,.,13
+o200k_base,The flight to Goa was,1,The,976
+o200k_base,The flight to Goa was,2, flight,15243
+o200k_base,The flight to Goa was,3, to,316
+o200k_base,The flight to Goa was,4, Goa,117162
+o200k_base,The flight to Goa was,5, was,673
+gpt2,The flight to Goa was,1,The,464
+gpt2,The flight to Goa was,2, flight,5474
+gpt2,The flight to Goa was,3, to,284
+gpt2,The flight to Goa was,4, Go,1514
+gpt2,The flight to Goa was,5,a,64
+gpt2,The flight to Goa was,6, was,373
+o200k_base,hotel,1,hotel,62989
+gpt2,hotel,1,hot,8940
+gpt2,hotel,2,el,417
+o200k_base, hotel,1, hotel,6372
+gpt2, hotel,1, hotel,7541
+o200k_base,HOTEL,1,HOT,112722
+o200k_base,HOTEL,2,EL,3651
+gpt2,HOTEL,1,H,39
+gpt2,HOTEL,2,OT,2394
+gpt2,HOTEL,3,EL,3698
+o200k_base,unbelievably,1,un,373
+o200k_base,unbelievably,2,bel,9880
+o200k_base,unbelievably,3,ievably,153516
+gpt2,unbelievably,1,un,403
+gpt2,unbelievably,2,bel,6667
+gpt2,unbelievably,3,iev,11203
+gpt2,unbelievably,4,ably,1346
+o200k_base,rescheduling,1,res,430
+o200k_base,rescheduling,2,cheduling,82319
+gpt2,rescheduling,1,res,411
+gpt2,rescheduling,2,ched,1740
+gpt2,rescheduling,3,uling,16619
+o200k_base,Visakhapatnam,1,Vis,4282
+o200k_base,Visakhapatnam,2,akh,13716
+o200k_base,Visakhapatnam,3,apat,11017
+o200k_base,Visakhapatnam,4,nam,12089
+gpt2,Visakhapatnam,1,Vis,15854
+gpt2,Visakhapatnam,2,akh,11322
+gpt2,Visakhapatnam,3,ap,499
+gpt2,Visakhapatnam,4,at,265
+gpt2,Visakhapatnam,5,nam,7402
+o200k_base,PNR 4821937560,1,PN,14513
+o200k_base,PNR 4821937560,2,R,49
+o200k_base,PNR 4821937560,3, ,220
+o200k_base,PNR 4821937560,4,482,41522
+o200k_base,PNR 4821937560,5,193,9244
+o200k_base,PNR 4821937560,6,756,45458
+o200k_base,PNR 4821937560,7,0,15
+gpt2,PNR 4821937560,1,PN,13137
+gpt2,PNR 4821937560,2,R,49
+gpt2,PNR 4821937560,3, 48,4764
+gpt2,PNR 4821937560,4,219,28896
+gpt2,PNR 4821937560,5,375,22318
+gpt2,PNR 4821937560,6,60,1899
