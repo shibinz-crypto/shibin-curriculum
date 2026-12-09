@@ -112,3 +112,9 @@ Hint: Count the "yes" answers you need before buying.
 > <span style="color:#2F7DDE">**How do you turn your own shopping rule into steps a computer can follow?**</span>
 >
 > What would you want it to do when the money runs short?
+
+---
+
+### <span style="color:#2F7DDE">Set Up Before the Session</span>
+
+> <span style="color:#2F7DDE">**Do this before the session starts.**</span> You will write and run code in Google Colab, a free tool that works in your web browser. You do not need to install anything. Here is the detailed documentation for the setup: [Google Colab setup guide](https://coding-platform.s3.amazonaws.com/dev/lms/tickets/38ff8c80-3f74-4879-a534-ad37df6af001/vU3paNCNHyCzrLmu.pdf)
