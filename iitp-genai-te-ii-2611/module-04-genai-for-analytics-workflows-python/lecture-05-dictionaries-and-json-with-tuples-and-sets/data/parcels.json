@@ -1,0 +1,2173 @@
+[
+ {
+  "parcel_id": "PD1001",
+  "city": "Jaipur",
+  "status": "Out for Delivery",
+  "weight_kg": 1.2,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1002",
+  "city": "Pune",
+  "status": "At Hub",
+  "weight_kg": 2.5,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Nagpur",
+   "Nagpur",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1003",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 0.8,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-02",
+  "hubs": [
+   "Pune",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1004",
+  "city": "Pune",
+  "status": "In Transit",
+  "weight_kg": 0.1,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Leela",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1005",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 25.0,
+  "attempts": 3,
+  "cod": true,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Pune",
+   "Kochi",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1006",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 7.9,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Pune",
+   "Bhopal",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1007",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 1.9,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-10",
+  "hubs": [
+   "Jaipur",
+   "Pune",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Nisha",
+   "area": "Block B"
+  },
+  "landmark": "Near the library"
+ },
+ {
+  "parcel_id": "PD1008",
+  "city": "Pune",
+  "status": "At Hub",
+  "weight_kg": 1.3,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Bhopal",
+   "Bhopal",
+   "Indore",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block E"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1009",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 4.6,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-01",
+  "hubs": [
+   "Nagpur",
+   "Kochi",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1010",
+  "city": "Nagpur",
+  "status": "At Hub",
+  "weight_kg": 5.7,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Surat",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1011",
+  "city": "Kochi",
+  "status": "At Hub",
+  "weight_kg": 5.8,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Joseph",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1012",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 2.9,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-06",
+  "hubs": [
+   "Indore",
+   "Indore",
+   "Lucknow",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1013",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 4.4,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Bhopal",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1014",
+  "city": "Bhopal",
+  "status": "In Transit",
+  "weight_kg": 2.8,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1015",
+  "city": "Kochi",
+  "status": "In Transit",
+  "weight_kg": 3.9,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1016",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 8.0,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-08",
+  "hubs": [
+   "Kochi",
+   "Indore",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1017",
+  "city": "Kochi",
+  "status": "In Transit",
+  "weight_kg": 3.5,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Indore",
+   "Nagpur",
+   "Nagpur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1018",
+  "city": "Pune",
+  "status": "In Transit",
+  "weight_kg": 5.3,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Bhopal",
+   "Pune",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1019",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 6.2,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Indore",
+   "Indore",
+   "Nagpur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block A"
+  },
+  "landmark": "Behind the bus stand"
+ },
+ {
+  "parcel_id": "PD1020",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 8.5,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-02",
+  "hubs": [
+   "Pune",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1021",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 5.0,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-05",
+  "hubs": [
+   "Jaipur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1022",
+  "city": "Pune",
+  "status": "In Transit",
+  "weight_kg": 6.6,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Bhopal",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1023",
+  "city": "Kochi",
+  "status": "In Transit",
+  "weight_kg": 4.0,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Jaipur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Neil",
+   "area": "Block F"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1024",
+  "city": "Bhopal",
+  "status": "At Hub",
+  "weight_kg": 1.3,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1025",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 3.0,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-02",
+  "hubs": [
+   "Jaipur",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1026",
+  "city": "Jaipur",
+  "status": "In Transit",
+  "weight_kg": 7.2,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Indore",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1027",
+  "city": "Pune",
+  "status": "Out for Delivery",
+  "weight_kg": 8.5,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Bhopal",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1028",
+  "city": "Kochi",
+  "status": "Out for Delivery",
+  "weight_kg": 7.0,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Lucknow",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1029",
+  "city": "Pune",
+  "status": "In Transit",
+  "weight_kg": 8.7,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Jaipur",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block C"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1030",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 0.7,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-05",
+  "hubs": [
+   "Pune",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1031",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 4.2,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-05",
+  "hubs": [
+   "Jaipur",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1032",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 4.0,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Jaipur",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1033",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 8.7,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Kochi",
+   "Kochi",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1034",
+  "city": "Pune",
+  "status": "Out for Delivery",
+  "weight_kg": 7.6,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1035",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 7.0,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-10",
+  "hubs": [
+   "Surat",
+   "Nagpur",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1036",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 2.2,
+  "attempts": 2,
+  "cod": true,
+  "delivered_on": "2026-12-01",
+  "hubs": [
+   "Surat",
+   "Indore",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1037",
+  "city": "Indore",
+  "status": "In Transit",
+  "weight_kg": 3.7,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Bhopal",
+   "Jaipur",
+   "Indore",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1038",
+  "city": "Bhopal",
+  "status": "Out for Delivery",
+  "weight_kg": 0.3,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Surat",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Joseph",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1039",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 2.4,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-10",
+  "hubs": [
+   "Jaipur",
+   "Pune",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block E"
+  },
+  "landmark": "Behind the bus stand"
+ },
+ {
+  "parcel_id": "PD1040",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 2.8,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Indore",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block F"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1041",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 8.0,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Nagpur",
+   "Lucknow",
+   "Lucknow",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Dev",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1042",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 4.5,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-11",
+  "hubs": [
+   "Kochi",
+   "Indore",
+   "Bhopal",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Nisha",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1043",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 6.2,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-11",
+  "hubs": [
+   "Kochi",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1044",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 7.7,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-01",
+  "hubs": [
+   "Jaipur",
+   "Indore",
+   "Indore",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1045",
+  "city": "Kochi",
+  "status": "At Hub",
+  "weight_kg": 4.2,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Indore",
+   "Nagpur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1046",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 6.2,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Lucknow",
+   "Surat",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1047",
+  "city": "Surat",
+  "status": "Out for Delivery",
+  "weight_kg": 4.4,
+  "attempts": 2,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Surat",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Neil",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1048",
+  "city": "Bhopal",
+  "status": "At Hub",
+  "weight_kg": 0.2,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block F"
+  },
+  "landmark": "Near the library"
+ },
+ {
+  "parcel_id": "PD1049",
+  "city": "Surat",
+  "status": "In Transit",
+  "weight_kg": 4.4,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Nagpur",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block C"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1050",
+  "city": "Jaipur",
+  "status": "Out for Delivery",
+  "weight_kg": 0.4,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1051",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 4.0,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-01",
+  "hubs": [
+   "Pune",
+   "Indore",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block E"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1052",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 2.0,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Kochi",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block A"
+  },
+  "landmark": "Behind the bus stand"
+ },
+ {
+  "parcel_id": "PD1053",
+  "city": "Nagpur",
+  "status": "At Hub",
+  "weight_kg": 3.2,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Lucknow",
+   "Lucknow",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1054",
+  "city": "Lucknow",
+  "status": "Out for Delivery",
+  "weight_kg": 7.8,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Kochi",
+   "Lucknow",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1055",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 5.9,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Lucknow",
+   "Jaipur",
+   "Surat",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block D"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1056",
+  "city": "Indore",
+  "status": "Out for Delivery",
+  "weight_kg": 7.5,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Lucknow",
+   "Nagpur",
+   "Nagpur",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Asha",
+   "area": "Block E"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1057",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 7.4,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-04",
+  "hubs": [
+   "Lucknow",
+   "Nagpur",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Leela",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1058",
+  "city": "Pune",
+  "status": "Returned",
+  "weight_kg": 6.0,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Jaipur",
+   "Indore",
+   "Indore",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1059",
+  "city": "Kochi",
+  "status": "Out for Delivery",
+  "weight_kg": 7.0,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1060",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 1.4,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Pune",
+   "Jaipur",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1061",
+  "city": "Bhopal",
+  "status": "Out for Delivery",
+  "weight_kg": 5.1,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Kochi",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Joseph",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1062",
+  "city": "Kochi",
+  "status": "At Hub",
+  "weight_kg": 4.9,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Lucknow",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1063",
+  "city": "Jaipur",
+  "status": "At Hub",
+  "weight_kg": 5.6,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Bhopal",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1064",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 0.5,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-05",
+  "hubs": [
+   "Pune",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block E"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1065",
+  "city": "Lucknow",
+  "status": "In Transit",
+  "weight_kg": 5.7,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Indore",
+   "Surat",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1066",
+  "city": "Kochi",
+  "status": "Returned",
+  "weight_kg": 7.2,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Bhopal",
+   "Jaipur",
+   "Jaipur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1067",
+  "city": "Surat",
+  "status": "In Transit",
+  "weight_kg": 2.3,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Indore",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block C"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1068",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 1.4,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Lucknow",
+   "Bhopal",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Dev",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1069",
+  "city": "Bhopal",
+  "status": "At Hub",
+  "weight_kg": 8.1,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Nagpur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Asha",
+   "area": "Block F"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1070",
+  "city": "Jaipur",
+  "status": "At Hub",
+  "weight_kg": 3.5,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Bhopal",
+   "Bhopal",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1071",
+  "city": "Jaipur",
+  "status": "Out for Delivery",
+  "weight_kg": 8.8,
+  "attempts": 3,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Lucknow",
+   "Nagpur",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1072",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 7.2,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-11",
+  "hubs": [
+   "Bhopal",
+   "Bhopal",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1073",
+  "city": "Bhopal",
+  "status": "Out for Delivery",
+  "weight_kg": 5.5,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Jaipur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Nisha",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1074",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 3.0,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-08",
+  "hubs": [
+   "Nagpur",
+   "Indore",
+   "Surat",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1075",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 1.5,
+  "attempts": 2,
+  "cod": true,
+  "delivered_on": "2026-12-02",
+  "hubs": [
+   "Indore",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Asha",
+   "area": "Block F"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1076",
+  "city": "Jaipur",
+  "status": "In Transit",
+  "weight_kg": 2.0,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1077",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 2.7,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Bhopal",
+   "Bhopal",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Ritu",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1078",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 7.6,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Jaipur",
+   "Bhopal",
+   "Indore",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block D"
+  },
+  "landmark": "Near the library"
+ },
+ {
+  "parcel_id": "PD1079",
+  "city": "Surat",
+  "status": "In Transit",
+  "weight_kg": 4.1,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Jaipur",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1080",
+  "city": "Pune",
+  "status": "At Hub",
+  "weight_kg": 0.2,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Surat",
+   "Kochi",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1081",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 8.0,
+  "attempts": 2,
+  "cod": false,
+  "delivered_on": "2026-12-07",
+  "hubs": [
+   "Indore",
+   "Kochi",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1082",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 8.4,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-10",
+  "hubs": [
+   "Indore",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1083",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 1.3,
+  "attempts": 3,
+  "cod": true,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Nagpur",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1084",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 3.7,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-08",
+  "hubs": [
+   "Indore",
+   "Bhopal",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1085",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 8.8,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Pune",
+   "Bhopal",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1086",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 3.1,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Kochi",
+   "Surat",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1087",
+  "city": "Kochi",
+  "status": "At Hub",
+  "weight_kg": 2.3,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Leela",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1088",
+  "city": "Jaipur",
+  "status": "Out for Delivery",
+  "weight_kg": 2.0,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Lucknow",
+   "Bhopal",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1089",
+  "city": "Surat",
+  "status": "Delivered",
+  "weight_kg": 8.0,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-02",
+  "hubs": [
+   "Pune",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Neil",
+   "area": "Block F"
+  }
+ },
+ {
+  "parcel_id": "PD1090",
+  "city": "Indore",
+  "status": "Out for Delivery",
+  "weight_kg": 1.8,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Bhopal",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Asha",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1091",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 0.3,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-09",
+  "hubs": [
+   "Surat",
+   "Lucknow",
+   "Kochi",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Leela",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1092",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 2.8,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-04",
+  "hubs": [
+   "Lucknow",
+   "Indore",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block B"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1093",
+  "city": "Indore",
+  "status": "At Hub",
+  "weight_kg": 0.4,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Kochi",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1094",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 2.2,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-06",
+  "hubs": [
+   "Indore",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Neil",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1095",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 3.2,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-06",
+  "hubs": [
+   "Kochi",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block B"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1096",
+  "city": "Indore",
+  "status": "In Transit",
+  "weight_kg": 3.7,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Nagpur",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Dev",
+   "area": "Block A"
+  }
+ },
+ {
+  "parcel_id": "PD1097",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 5.7,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-04",
+  "hubs": [
+   "Bhopal",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1098",
+  "city": "Bhopal",
+  "status": "In Transit",
+  "weight_kg": 4.1,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Pune",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Nisha",
+   "area": "Block D"
+  }
+ },
+ {
+  "parcel_id": "PD1099",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 5.8,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-07",
+  "hubs": [
+   "Nagpur",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1100",
+  "city": "Surat",
+  "status": "In Transit",
+  "weight_kg": 5.8,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Jaipur",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Joseph",
+   "area": "Block E"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1101",
+  "city": "Pune",
+  "status": "Delivered",
+  "weight_kg": 0.8,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Nagpur",
+   "Lucknow",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block B"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1102",
+  "city": "Pune",
+  "status": "In Transit",
+  "weight_kg": 6.3,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Kochi",
+   "Lucknow",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Farah",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1103",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 8.5,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Lucknow",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1104",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 2.5,
+  "attempts": 2,
+  "cod": true,
+  "delivered_on": "2026-12-06",
+  "hubs": [
+   "Indore",
+   "Indore",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block F"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1105",
+  "city": "Nagpur",
+  "status": "At Hub",
+  "weight_kg": 1.2,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Indore",
+   "Lucknow",
+   "Nagpur",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1106",
+  "city": "Surat",
+  "status": "In Transit",
+  "weight_kg": 2.1,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Lucknow",
+   "Pune",
+   "Surat"
+  ],
+  "receiver": {
+   "name": "Sana",
+   "area": "Block B"
+  },
+  "landmark": "Near the library"
+ },
+ {
+  "parcel_id": "PD1107",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 1.7,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-10",
+  "hubs": [
+   "Jaipur",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Imran",
+   "area": "Block E"
+  }
+ },
+ {
+  "parcel_id": "PD1108",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 4.8,
+  "attempts": 3,
+  "cod": true,
+  "delivered_on": "2026-12-06",
+  "hubs": [
+   "Indore",
+   "Bhopal",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Kabir",
+   "area": "Block C"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1109",
+  "city": "Lucknow",
+  "status": "In Transit",
+  "weight_kg": 7.0,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Pune",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block F"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1110",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 4.8,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-08",
+  "hubs": [
+   "Lucknow",
+   "Bhopal",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block E"
+  },
+  "landmark": "Near the library"
+ },
+ {
+  "parcel_id": "PD1111",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 8.2,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-08",
+  "hubs": [
+   "Kochi",
+   "Nagpur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Leela",
+   "area": "Block B"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1112",
+  "city": "Bhopal",
+  "status": "Delivered",
+  "weight_kg": 1.5,
+  "attempts": 1,
+  "cod": true,
+  "delivered_on": "2026-12-01",
+  "hubs": [
+   "Surat",
+   "Jaipur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block A"
+  },
+  "landmark": "Blue gate"
+ },
+ {
+  "parcel_id": "PD1113",
+  "city": "Bhopal",
+  "status": "At Hub",
+  "weight_kg": 2.7,
+  "attempts": 0,
+  "cod": true,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Bhopal"
+  ],
+  "receiver": {
+   "name": "Vikram",
+   "area": "Block E"
+  },
+  "landmark": "Opposite the park"
+ },
+ {
+  "parcel_id": "PD1114",
+  "city": "Nagpur",
+  "status": "Delivered",
+  "weight_kg": 8.4,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Lucknow",
+   "Indore",
+   "Nagpur",
+   "Nagpur"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block C"
+  }
+ },
+ {
+  "parcel_id": "PD1115",
+  "city": "Pune",
+  "status": "In Transit",
+  "weight_kg": 7.5,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Bhopal",
+   "Pune",
+   "Pune"
+  ],
+  "receiver": {
+   "name": "Tara",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1116",
+  "city": "Jaipur",
+  "status": "Delivered",
+  "weight_kg": 0.7,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Surat",
+   "Jaipur"
+  ],
+  "receiver": {
+   "name": "Arjun",
+   "area": "Block A"
+  },
+  "landmark": "Behind the bus stand"
+ },
+ {
+  "parcel_id": "PD1117",
+  "city": "Indore",
+  "status": "At Hub",
+  "weight_kg": 0.7,
+  "attempts": 0,
+  "cod": false,
+  "delivered_on": null,
+  "hubs": [
+   "Nagpur",
+   "Pune",
+   "Pune",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block F"
+  },
+  "landmark": "Behind the bus stand"
+ },
+ {
+  "parcel_id": "PD1118",
+  "city": "Indore",
+  "status": "Delivered",
+  "weight_kg": 8.5,
+  "attempts": 3,
+  "cod": false,
+  "delivered_on": "2026-12-03",
+  "hubs": [
+   "Pune",
+   "Indore"
+  ],
+  "receiver": {
+   "name": "Meera",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1119",
+  "city": "Lucknow",
+  "status": "Delivered",
+  "weight_kg": 7.7,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-12",
+  "hubs": [
+   "Nagpur",
+   "Lucknow",
+   "Lucknow"
+  ],
+  "receiver": {
+   "name": "Rohan",
+   "area": "Block B"
+  }
+ },
+ {
+  "parcel_id": "PD1120",
+  "city": "Kochi",
+  "status": "Delivered",
+  "weight_kg": 0.8,
+  "attempts": 1,
+  "cod": false,
+  "delivered_on": "2026-12-06",
+  "hubs": [
+   "Indore",
+   "Kochi"
+  ],
+  "receiver": {
+   "name": "Leela",
+   "area": "Block C"
+  }
+ }
+]
