@@ -1,0 +1,145 @@
+-- Beauty store orders, invented for teaching. Price is in rupees per unit.
+DROP TABLE IF EXISTS orders;
+CREATE TABLE orders (
+    order_id      INTEGER PRIMARY KEY,
+    customer_name TEXT NOT NULL,
+    city          TEXT NOT NULL,
+    category      TEXT NOT NULL,
+    product       TEXT NOT NULL,
+    price         INTEGER NOT NULL,
+    quantity      INTEGER NOT NULL,
+    payment_mode  TEXT NOT NULL,
+    order_status  TEXT NOT NULL,
+    order_date    TEXT NOT NULL
+);
+
+INSERT INTO orders VALUES (1001, 'Rahul Reddy', 'Chennai', 'Makeup', 'Matte Lipstick', 499, 1, 'Card', 'Delivered', '2026-09-02');
+INSERT INTO orders VALUES (1002, 'Nikhil Nair', 'Chennai', 'Bath and Body', 'Lip Balm', 349, 1, 'UPI', 'Delivered', '2026-09-02');
+INSERT INTO orders VALUES (1003, 'Isha Kapoor', 'Hyderabad', 'Bath and Body', 'Body Lotion', 699, 1, 'UPI', 'Delivered', '2026-09-03');
+INSERT INTO orders VALUES (1004, 'Farhan Mehta', 'Delhi', 'Skincare', 'Moisturiser', 699, 1, 'Card', 'Delivered', '2026-09-03');
+INSERT INTO orders VALUES (1005, 'Rahul Khan', 'Delhi', 'Bath and Body', 'Lip Balm', 199, 1, 'Cash on Delivery', 'Delivered', '2026-09-03');
+INSERT INTO orders VALUES (1006, 'Meera Mehta', 'Bengaluru', 'Haircare', 'Conditioner', 349, 1, 'UPI', 'Delivered', '2026-09-03');
+INSERT INTO orders VALUES (1007, 'Kavya Bose', 'Jaipur', 'Makeup', 'Kajal', 199, 1, 'Card', 'Returned', '2026-09-03');
+INSERT INTO orders VALUES (1008, 'Rahul Iyer', 'Delhi', 'Haircare', 'Conditioner', 299, 1, 'UPI', 'Delivered', '2026-09-04');
+INSERT INTO orders VALUES (1009, 'Aarav Iyer', 'Mumbai', 'Skincare', 'Moisturiser', 399, 3, 'Card', 'Delivered', '2026-09-05');
+INSERT INTO orders VALUES (1010, 'Karan Patel', 'Bengaluru', 'Makeup', 'Compact Powder', 649, 1, 'UPI', 'Delivered', '2026-09-07');
+INSERT INTO orders VALUES (1011, 'Aarav Bose', 'Delhi', 'Makeup', 'Kajal', 349, 1, 'UPI', 'Delivered', '2026-09-07');
+INSERT INTO orders VALUES (1012, 'Rohan Joshi', 'Delhi', 'Skincare', 'Face Serum', 1000, 3, 'UPI', 'Delivered', '2026-09-07');
+INSERT INTO orders VALUES (1013, 'Divya Patel', 'Pune', 'Makeup', 'Kajal', 249, 3, 'Cash on Delivery', 'Cancelled', '2026-09-08');
+INSERT INTO orders VALUES (1014, 'Divya Iyer', 'Pune', 'Skincare', 'Moisturiser', 399, 1, 'UPI', 'Delivered', '2026-09-09');
+INSERT INTO orders VALUES (1015, 'Neha Patel', 'Chennai', 'Skincare', 'Moisturiser', 599, 3, 'Card', 'Cancelled', '2026-09-09');
+INSERT INTO orders VALUES (1016, 'Zoya Joshi', 'Hyderabad', 'Makeup', 'Compact Powder', 999, 2, 'Card', 'Delivered', '2026-09-09');
+INSERT INTO orders VALUES (1017, 'Karan Menon', 'Kolkata', 'Skincare', 'Face Serum', 1549, 1, 'UPI', 'Delivered', '2026-09-10');
+INSERT INTO orders VALUES (1018, 'Ananya Das', 'Bengaluru', 'Bath and Body', 'Body Lotion', 649, 1, 'UPI', 'Returned', '2026-09-11');
+INSERT INTO orders VALUES (1019, 'Deepa Mehta', 'Chennai', 'Makeup', 'Kajal', 249, 1, 'Cash on Delivery', 'Delivered', '2026-09-11');
+INSERT INTO orders VALUES (1020, 'Aditi Iyer', 'Pune', 'Makeup', 'Kajal', 299, 1, 'UPI', 'Cancelled', '2026-09-12');
+INSERT INTO orders VALUES (1021, 'Rohan Khan', 'Delhi', 'Makeup', 'Liquid Lipstick', 449, 2, 'Card', 'Returned', '2026-09-12');
+INSERT INTO orders VALUES (1022, 'Meera Sharma', 'Chennai', 'Haircare', 'Hair Serum', 399, 1, 'UPI', 'Delivered', '2026-09-12');
+INSERT INTO orders VALUES (1023, 'Isha Nair', 'Jaipur', 'Bath and Body', 'Lip Balm', 349, 1, 'UPI', 'Delivered', '2026-09-12');
+INSERT INTO orders VALUES (1024, 'Arjun Mehta', 'Delhi', 'Haircare', 'Shampoo', 299, 1, 'UPI', 'Delivered', '2026-09-12');
+INSERT INTO orders VALUES (1025, 'Pooja Iyer', 'Delhi', 'Makeup', 'Compact Powder', 1149, 1, 'UPI', 'Delivered', '2026-09-14');
+INSERT INTO orders VALUES (1026, 'Sneha Reddy', 'Hyderabad', 'Skincare', 'Moisturiser', 799, 5, 'UPI', 'Delivered', '2026-09-16');
+INSERT INTO orders VALUES (1027, 'Deepa Iyer', 'Bengaluru', 'Makeup', 'Matte Lipstick', 299, 1, 'UPI', 'Shipped', '2026-09-16');
+INSERT INTO orders VALUES (1028, 'Zoya Mehta', 'Jaipur', 'Haircare', 'Hair Serum', 499, 1, 'Card', 'Shipped', '2026-09-20');
+INSERT INTO orders VALUES (1029, 'Deepa Reddy', 'Hyderabad', 'Makeup', 'Liquid Lipstick', 1149, 1, 'UPI', 'Delivered', '2026-09-20');
+INSERT INTO orders VALUES (1030, 'Bhavna Nair', 'Bengaluru', 'Skincare', 'Sunscreen', 699, 1, 'Card', 'Delivered', '2026-09-21');
+INSERT INTO orders VALUES (1031, 'Divya Mehta', 'Delhi', 'Skincare', 'Face Wash', 499, 1, 'UPI', 'Delivered', '2026-09-21');
+INSERT INTO orders VALUES (1032, 'Farhan Patel', 'Kolkata', 'Bath and Body', 'Body Lotion', 699, 1, 'UPI', 'Delivered', '2026-09-21');
+INSERT INTO orders VALUES (1033, 'Ananya Reddy', 'Bengaluru', 'Bath and Body', 'Body Wash', 249, 2, 'UPI', 'Shipped', '2026-09-22');
+INSERT INTO orders VALUES (1034, 'Deepa Joshi', 'Bengaluru', 'Skincare', 'Face Wash', 299, 1, 'UPI', 'Delivered', '2026-09-23');
+INSERT INTO orders VALUES (1035, 'Divya Bose', 'Delhi', 'Skincare', 'Face Wash', 449, 1, 'Cash on Delivery', 'Delivered', '2026-09-23');
+INSERT INTO orders VALUES (1036, 'Bhavna Bose', 'Delhi', 'Skincare', 'Moisturiser', 299, 1, 'Cash on Delivery', 'Delivered', '2026-09-23');
+INSERT INTO orders VALUES (1037, 'Neha Nair', 'Bengaluru', 'Skincare', 'Night Cream', 1899, 1, 'UPI', 'Delivered', '2026-09-25');
+INSERT INTO orders VALUES (1038, 'Aarav Das', 'Pune', 'Makeup', 'Liquid Lipstick', 1099, 1, 'Card', 'Delivered', '2026-09-25');
+INSERT INTO orders VALUES (1039, 'Meera Menon', 'Mumbai', 'Skincare', 'Sunscreen', 399, 1, 'UPI', 'Delivered', '2026-09-26');
+INSERT INTO orders VALUES (1040, 'Meera Reddy', 'Bengaluru', 'Makeup', 'Kajal', 199, 1, 'UPI', 'Delivered', '2026-09-29');
+INSERT INTO orders VALUES (1041, 'Arjun Kapoor', 'Pune', 'Makeup', 'Foundation', 1599, 1, 'Card', 'Delivered', '2026-09-30');
+INSERT INTO orders VALUES (1042, 'Isha Reddy', 'Pune', 'Skincare', 'Face Serum', 1299, 3, 'Cash on Delivery', 'Delivered', '2026-10-01');
+INSERT INTO orders VALUES (1043, 'Rohan Menon', 'Kolkata', 'Makeup', 'Kajal', 199, 1, 'Card', 'Delivered', '2026-10-03');
+INSERT INTO orders VALUES (1044, 'Rahul Menon', 'Bengaluru', 'Bath and Body', 'Lip Balm', 299, 2, 'Cash on Delivery', 'Delivered', '2026-10-03');
+INSERT INTO orders VALUES (1045, 'Rohan Sharma', 'Chennai', 'Makeup', 'Matte Lipstick', 699, 1, 'UPI', 'Delivered', '2026-10-04');
+INSERT INTO orders VALUES (1046, 'Aditi Nair', 'Bengaluru', 'Skincare', 'Sunscreen', 599, 1, 'UPI', 'Returned', '2026-10-04');
+INSERT INTO orders VALUES (1047, 'Divya Khan', 'Mumbai', 'Makeup', 'Foundation', 1000, 2, 'UPI', 'Delivered', '2026-10-05');
+INSERT INTO orders VALUES (1048, 'Gaurav Das', 'Mumbai', 'Skincare', 'Moisturiser', 799, 1, 'Cash on Delivery', 'Delivered', '2026-10-05');
+INSERT INTO orders VALUES (1049, 'Varun Sharma', 'Pune', 'Bath and Body', 'Lip Balm', 199, 1, 'UPI', 'Cancelled', '2026-10-06');
+INSERT INTO orders VALUES (1050, 'Tanvi Reddy', 'Kolkata', 'Skincare', 'Face Wash', 449, 1, 'UPI', 'Delivered', '2026-10-06');
+INSERT INTO orders VALUES (1051, 'Zoya Kapoor', 'Pune', 'Makeup', 'Liquid Lipstick', 1299, 1, 'Card', 'Delivered', '2026-10-06');
+INSERT INTO orders VALUES (1052, 'Aditi Menon', 'Mumbai', 'Makeup', 'Kajal', 399, 1, 'Card', 'Delivered', '2026-10-06');
+INSERT INTO orders VALUES (1053, 'Gaurav Joshi', 'Mumbai', 'Makeup', 'Matte Lipstick', 699, 3, 'Cash on Delivery', 'Delivered', '2026-10-07');
+INSERT INTO orders VALUES (1054, 'Aarav Khan', 'Mumbai', 'Bath and Body', 'Body Lotion', 599, 1, 'UPI', 'Delivered', '2026-10-07');
+INSERT INTO orders VALUES (1055, 'Nikhil Mehta', 'Chennai', 'Makeup', 'Matte Lipstick', 699, 1, 'Cash on Delivery', 'Delivered', '2026-10-07');
+INSERT INTO orders VALUES (1056, 'Nikhil Sharma', 'Kolkata', 'Makeup', 'Liquid Lipstick', 1249, 1, 'Card', 'Shipped', '2026-10-08');
+INSERT INTO orders VALUES (1057, 'Karan Das', 'Bengaluru', 'Fragrance', 'Perfume', 2899, 1, 'Cash on Delivery', 'Shipped', '2026-10-08');
+INSERT INTO orders VALUES (1058, 'Rohan Iyer', 'Mumbai', 'Skincare', 'Face Wash', 499, 1, 'Cash on Delivery', 'Delivered', '2026-10-09');
+INSERT INTO orders VALUES (1059, 'Gaurav Khan', 'Mumbai', 'Skincare', 'Moisturiser', 1199, 1, 'Cash on Delivery', 'Cancelled', '2026-10-10');
+INSERT INTO orders VALUES (1060, 'Bhavna Kapoor', 'Delhi', 'Makeup', 'Compact Powder', 699, 2, 'Card', 'Returned', '2026-10-10');
+INSERT INTO orders VALUES (1061, 'Sana Das', 'Chennai', 'Haircare', 'Hair Serum', 949, 1, 'Cash on Delivery', 'Delivered', '2026-10-10');
+INSERT INTO orders VALUES (1062, 'Aditi Bose', 'Pune', 'Skincare', 'Face Serum', 1049, 1, 'UPI', 'Cancelled', '2026-10-11');
+INSERT INTO orders VALUES (1063, 'Ananya Kapoor', 'Delhi', 'Skincare', 'Face Wash', 299, 1, 'UPI', 'Delivered', '2026-10-11');
+INSERT INTO orders VALUES (1064, 'Aditi Patel', 'Indore', 'Fragrance', 'Perfume', 2499, 2, 'UPI', 'Delivered', '2026-10-11');
+INSERT INTO orders VALUES (1065, 'Isha Bose', 'Pune', 'Makeup', 'Compact Powder', 899, 1, 'Cash on Delivery', 'Shipped', '2026-10-12');
+INSERT INTO orders VALUES (1066, 'Pooja Das', 'Hyderabad', 'Makeup', 'Compact Powder', 549, 2, 'Cash on Delivery', 'Cancelled', '2026-10-12');
+INSERT INTO orders VALUES (1067, 'Sneha Sharma', 'Jaipur', 'Haircare', 'Conditioner', 499, 1, 'Card', 'Delivered', '2026-10-15');
+INSERT INTO orders VALUES (1068, 'Isha Sharma', 'Hyderabad', 'Skincare', 'Sunscreen', 849, 1, 'Cash on Delivery', 'Delivered', '2026-10-15');
+INSERT INTO orders VALUES (1069, 'Kavya Iyer', 'Delhi', 'Makeup', 'Compact Powder', 749, 1, 'Card', 'Delivered', '2026-10-18');
+INSERT INTO orders VALUES (1070, 'Pooja Kapoor', 'Bengaluru', 'Haircare', 'Hair Serum', 549, 1, 'UPI', 'Delivered', '2026-10-18');
+INSERT INTO orders VALUES (1071, 'Deepa Menon', 'Hyderabad', 'Fragrance', 'Perfume', 4999, 1, 'Cash on Delivery', 'Delivered', '2026-10-18');
+INSERT INTO orders VALUES (1072, 'Kavya Das', 'Chennai', 'Skincare', 'Face Wash', 449, 3, 'Card', 'Delivered', '2026-10-18');
+INSERT INTO orders VALUES (1073, 'Aarav Patel', 'Bengaluru', 'Haircare', 'Hair Serum', 499, 1, 'Cash on Delivery', 'Delivered', '2026-10-18');
+INSERT INTO orders VALUES (1074, 'Aarav Reddy', 'Hyderabad', 'Makeup', 'Compact Powder', 649, 1, 'Card', 'Delivered', '2026-10-20');
+INSERT INTO orders VALUES (1075, 'Neha Menon', 'Bengaluru', 'Makeup', 'Matte Lipstick', 299, 1, 'UPI', 'Cancelled', '2026-10-20');
+INSERT INTO orders VALUES (1076, 'Zoya Bose', 'Pune', 'Skincare', 'Sunscreen', 449, 1, 'UPI', 'Delivered', '2026-10-22');
+INSERT INTO orders VALUES (1077, 'Divya Kapoor', 'Pune', 'Skincare', 'Face Wash', 399, 1, 'Cash on Delivery', 'Delivered', '2026-10-22');
+INSERT INTO orders VALUES (1078, 'Arjun Bose', 'Hyderabad', 'Skincare', 'Night Cream', 2049, 1, 'UPI', 'Delivered', '2026-10-22');
+INSERT INTO orders VALUES (1079, 'Ananya Menon', 'Bengaluru', 'Makeup', 'Kajal', 349, 2, 'UPI', 'Delivered', '2026-10-24');
+INSERT INTO orders VALUES (1080, 'Riya Nair', 'Kolkata', 'Skincare', 'Night Cream', 799, 2, 'UPI', 'Delivered', '2026-10-24');
+INSERT INTO orders VALUES (1081, 'Varun Iyer', 'Bengaluru', 'Skincare', 'Face Serum', 1499, 1, 'UPI', 'Delivered', '2026-10-24');
+INSERT INTO orders VALUES (1082, 'Pooja Reddy', 'Bengaluru', 'Skincare', 'Sunscreen', 849, 1, 'Card', 'Delivered', '2026-10-25');
+INSERT INTO orders VALUES (1083, 'Aarav Kapoor', 'Chennai', 'Skincare', 'Night Cream', 1000, 2, 'Cash on Delivery', 'Shipped', '2026-10-26');
+INSERT INTO orders VALUES (1084, 'Tanvi Menon', 'Bengaluru', 'Skincare', 'Night Cream', 1049, 1, 'Card', 'Delivered', '2026-10-27');
+INSERT INTO orders VALUES (1085, 'Nikhil Das', 'Mumbai', 'Makeup', 'Kajal', 299, 1, 'Cash on Delivery', 'Returned', '2026-10-27');
+INSERT INTO orders VALUES (1086, 'Rahul Sharma', 'Pune', 'Skincare', 'Face Wash', 499, 1, 'UPI', 'Delivered', '2026-10-28');
+INSERT INTO orders VALUES (1087, 'Sana Kapoor', 'Kolkata', 'Makeup', 'Foundation', 849, 1, 'Card', 'Returned', '2026-10-28');
+INSERT INTO orders VALUES (1088, 'Sana Khan', 'Pune', 'Skincare', 'Moisturiser', 399, 1, 'UPI', 'Delivered', '2026-10-29');
+INSERT INTO orders VALUES (1089, 'Pooja Sharma', 'Delhi', 'Skincare', 'Sunscreen', 349, 1, 'UPI', 'Delivered', '2026-10-29');
+INSERT INTO orders VALUES (1090, 'Ananya Joshi', 'Delhi', 'Skincare', 'Face Serum', 1849, 1, 'UPI', 'Delivered', '2026-10-31');
+INSERT INTO orders VALUES (1091, 'Gaurav Bose', 'Mumbai', 'Makeup', 'Foundation', 1799, 3, 'UPI', 'Delivered', '2026-10-31');
+INSERT INTO orders VALUES (1092, 'Riya Bose', 'Mumbai', 'Skincare', 'Night Cream', 1499, 1, 'Card', 'Delivered', '2026-11-01');
+INSERT INTO orders VALUES (1093, 'Pooja Mehta', 'Chennai', 'Skincare', 'Face Serum', 1349, 1, 'UPI', 'Shipped', '2026-11-03');
+INSERT INTO orders VALUES (1094, 'Pooja Menon', 'Hyderabad', 'Makeup', 'Matte Lipstick', 899, 4, 'Cash on Delivery', 'Delivered', '2026-11-05');
+INSERT INTO orders VALUES (1095, 'Rohan Kapoor', 'Hyderabad', 'Haircare', 'Shampoo', 599, 1, 'Card', 'Delivered', '2026-11-05');
+INSERT INTO orders VALUES (1096, 'Sneha Bose', 'Kolkata', 'Skincare', 'Moisturiser', 449, 1, 'Card', 'Cancelled', '2026-11-06');
+INSERT INTO orders VALUES (1097, 'Kavya Reddy', 'Chennai', 'Skincare', 'Night Cream', 1299, 1, 'UPI', 'Delivered', '2026-11-07');
+INSERT INTO orders VALUES (1098, 'Gaurav Menon', 'Jaipur', 'Skincare', 'Night Cream', 1049, 1, 'UPI', 'Delivered', '2026-11-07');
+INSERT INTO orders VALUES (1099, 'Meera Bose', 'Kolkata', 'Fragrance', 'Perfume', 1749, 1, 'UPI', 'Delivered', '2026-11-08');
+INSERT INTO orders VALUES (1100, 'Ananya Mehta', 'Chennai', 'Skincare', 'Night Cream', 849, 1, 'Card', 'Returned', '2026-11-09');
+INSERT INTO orders VALUES (1101, 'Varun Khan', 'Delhi', 'Haircare', 'Hair Oil', 299, 1, 'UPI', 'Shipped', '2026-11-09');
+INSERT INTO orders VALUES (1102, 'Bhavna Joshi', 'Delhi', 'Skincare', 'Night Cream', 749, 1, 'Cash on Delivery', 'Shipped', '2026-11-10');
+INSERT INTO orders VALUES (1103, 'Sneha Das', 'Mumbai', 'Makeup', 'Kajal', 249, 1, 'Card', 'Delivered', '2026-11-10');
+INSERT INTO orders VALUES (1104, 'Farhan Joshi', 'Bengaluru', 'Skincare', 'Sunscreen', 799, 1, 'UPI', 'Delivered', '2026-11-11');
+INSERT INTO orders VALUES (1105, 'Rohan Patel', 'Bengaluru', 'Makeup', 'Foundation', 1399, 1, 'UPI', 'Delivered', '2026-11-12');
+INSERT INTO orders VALUES (1106, 'Sneha Iyer', 'Hyderabad', 'Bath and Body', 'Body Wash', 449, 1, 'UPI', 'Delivered', '2026-11-12');
+INSERT INTO orders VALUES (1107, 'Zoya Patel', 'Jaipur', 'Makeup', 'Compact Powder', 499, 2, 'Cash on Delivery', 'Cancelled', '2026-11-13');
+INSERT INTO orders VALUES (1108, 'Isha Patel', 'Mumbai', 'Skincare', 'Night Cream', 2149, 1, 'UPI', 'Delivered', '2026-11-13');
+INSERT INTO orders VALUES (1109, 'Rahul Mehta', 'Jaipur', 'Makeup', 'Compact Powder', 1049, 1, 'Card', 'Shipped', '2026-11-16');
+INSERT INTO orders VALUES (1110, 'Nikhil Reddy', 'Bengaluru', 'Makeup', 'Matte Lipstick', 799, 1, 'UPI', 'Shipped', '2026-11-18');
+INSERT INTO orders VALUES (1111, 'Deepa Kapoor', 'Kolkata', 'Skincare', 'Moisturiser', 749, 2, 'Card', 'Delivered', '2026-11-18');
+INSERT INTO orders VALUES (1112, 'Tanvi Kapoor', 'Kolkata', 'Bath and Body', 'Body Wash', 299, 1, 'UPI', 'Delivered', '2026-11-19');
+INSERT INTO orders VALUES (1113, 'Bhavna Das', 'Chennai', 'Makeup', 'Compact Powder', 599, 2, 'Card', 'Delivered', '2026-11-21');
+INSERT INTO orders VALUES (1114, 'Tanvi Patel', 'Hyderabad', 'Makeup', 'Liquid Lipstick', 649, 1, 'UPI', 'Shipped', '2026-11-22');
+INSERT INTO orders VALUES (1115, 'Nikhil Bose', 'Mumbai', 'Skincare', 'Sunscreen', 649, 1, 'Card', 'Cancelled', '2026-11-23');
+INSERT INTO orders VALUES (1116, 'Gaurav Sharma', 'Pune', 'Skincare', 'Face Wash', 249, 1, 'Cash on Delivery', 'Returned', '2026-11-24');
+INSERT INTO orders VALUES (1117, 'Divya Menon', 'Kolkata', 'Skincare', 'Night Cream', 1499, 1, 'UPI', 'Delivered', '2026-11-24');
+INSERT INTO orders VALUES (1118, 'Neha Reddy', 'Kolkata', 'Bath and Body', 'Body Lotion', 499, 1, 'UPI', 'Cancelled', '2026-11-24');
+INSERT INTO orders VALUES (1119, 'Gaurav Mehta', 'Hyderabad', 'Skincare', 'Night Cream', 749, 1, 'UPI', 'Shipped', '2026-11-25');
+INSERT INTO orders VALUES (1120, 'Divya Reddy', 'Bengaluru', 'Skincare', 'Face Wash', 399, 1, 'UPI', 'Delivered', '2026-11-25');
+INSERT INTO orders VALUES (1121, 'Isha Iyer', 'Delhi', 'Makeup', 'Matte Lipstick', 549, 1, 'UPI', 'Delivered', '2026-11-25');
+INSERT INTO orders VALUES (1122, 'Aditi Joshi', 'Bengaluru', 'Makeup', 'Matte Lipstick', 499, 1, 'Card', 'Delivered', '2026-11-25');
+INSERT INTO orders VALUES (1123, 'Nikhil Patel', 'Hyderabad', 'Skincare', 'Face Serum', 899, 1, 'UPI', 'Delivered', '2026-11-27');
+INSERT INTO orders VALUES (1124, 'Zoya Khan', 'Delhi', 'Makeup', 'Matte Lipstick', 899, 1, 'UPI', 'Delivered', '2026-11-27');
+INSERT INTO orders VALUES (1125, 'Arjun Das', 'Chennai', 'Fragrance', 'Body Mist', 749, 1, 'Cash on Delivery', 'Shipped', '2026-11-28');
+INSERT INTO orders VALUES (1126, 'Neha Bose', 'Chennai', 'Makeup', 'Kajal', 399, 1, 'Cash on Delivery', 'Cancelled', '2026-11-28');
+INSERT INTO orders VALUES (1127, 'Riya Menon', 'Chennai', 'Skincare', 'Face Wash', 349, 1, 'Card', 'Cancelled', '2026-11-28');
+INSERT INTO orders VALUES (1128, 'Tanvi Sharma', 'Hyderabad', 'Skincare', 'Moisturiser', 799, 1, 'Card', 'Cancelled', '2026-11-28');
+INSERT INTO orders VALUES (1129, 'Sneha Patel', 'Delhi', 'Bath and Body', 'Body Lotion', 349, 1, 'UPI', 'Cancelled', '2026-11-29');
+INSERT INTO orders VALUES (1130, 'Karan Sharma', 'Hyderabad', 'Haircare', 'Shampoo', 449, 1, 'Card', 'Returned', '2026-11-29');
