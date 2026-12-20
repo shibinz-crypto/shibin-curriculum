@@ -1,0 +1,121 @@
+member_id,name_typed,city_typed,plan_typed,months
+GM-BLR-0147,  ASHA   verma ,Bangalore ,  Gold-Plan ,3
+GM-CHN-0148,  kavya das,chennai,  Gold-Plan ,12
+GM-CHN-0149,IMRAN Nair , Chennai ,gold plan,3
+GM-PUN-0150,Nikhil  gupta,PUNE ,gold plan,3
+GM-BLR-0151,Isha  khan,Bengaluru,silver plan,1
+GM-PUN-0152,Meera  nair,Pune,SILVER,1
+GM-BLR-0153,  pooja iyer,bengaluru , Basic ,3
+GM-HYD-0154,POOJA Reddy ,Hyderabad,silver plan,12
+GM-HYD-0155,  diya patil, HYDERABAD,  Basic-Plan ,3
+GM-HYD-0156,  pooja das,Hyderabad,Gold Plan,6
+GM-PUN-0157,Arjun Nair, pune,  Basic-Plan ,3
+GM-BLR-0158,  neha joshi, Bangalore,silver plan,12
+GM-PUN-0159,Sana  bose,Pune,Gold,6
+GM-HYD-0160,  imran menon,Hyderabad,gold,1
+GM-BLR-0161,Diya Bose,Bengaluru,Silver,1
+GM-PUN-0162,Tara Menon, pune,basic ,6
+GM-PUN-0163,Isha  bose, pune,BASIC,1
+GM-CHN-0164,  isha shah,Chennai,  Gold-Plan ,12
+GM-HYD-0165,Nikhil  das,Hyderabad,basic ,1
+GM-BLR-0166,Imran  menon,bengaluru ,silver,1
+GM-HYD-0167,Kavya Singh,hyderabad ,basic ,6
+GM-CHN-0168,Imran Iyer,chennai, Basic ,6
+GM-HYD-0169,  isha joshi, HYDERABAD,Gold Plan,3
+GM-PUN-0170,  vikram khan,Pune,gold plan,1
+GM-HYD-0171,  neha gupta,hyderabad ,GOLD,3
+GM-BLR-0172,AARAV Nair ,Bengaluru,  Basic-Plan ,1
+GM-CHN-0173,Diya  bose,chennai,SILVER,12
+GM-CHN-0174,  arjun iyer, Chennai , Silver ,1
+GM-HYD-0175,  imran bose,hyderabad ,Silver,3
+GM-PUN-0176,Vikram Singh,PUNE , Silver ,12
+GM-PUN-0177,  arjun khan, pune,silver ,1
+GM-CHN-0178,Pooja  das,Chennai, Basic ,1
+GM-HYD-0179,  isha joshi, HYDERABAD,BASIC,3
+GM-PUN-0180,TARA Patil ,Pune,Silver,12
+GM-BLR-0181,Kavya Shah, Bangalore,Basic Plan,1
+GM-PUN-0182,FARHAN Nair , pune, Basic ,1
+GM-CHN-0183,VIKRAM Singh , Chennai , Basic ,1
+GM-CHN-0184,  aarav singh,Chennai,GOLD,3
+GM-CHN-0185,KAVYA Singh ,chennai,basic ,3
+GM-PUN-0186,AARAV Gupta ,Pune, Basic ,1
+GM-CHN-0187,Diya  singh,Chennai,basic plan,1
+GM-PUN-0188,  nikhil khan,Pune,Silver Plan,6
+GM-BLR-0189,Farhan Das,bengaluru ,Basic Plan,1
+GM-BLR-0190,Kabir Gupta,BENGALURU,basic,3
+GM-HYD-0191,  tara singh, HYDERABAD,basic,3
+GM-HYD-0192,Aarav  nair, HYDERABAD, Gold ,1
+GM-PUN-0193,AARAV Singh , pune,SILVER,1
+GM-PUN-0194,  pooja khan, pune,Silver,1
+GM-BLR-0195,VIKRAM Patil , Bangalore,  Basic-Plan ,1
+GM-PUN-0196,Kabir  menon, pune,Silver,3
+GM-PUN-0197,Diya Gupta, pune,  Gold-Plan ,3
+GM-CHN-0198,Neha  khan,Chennai,silver,3
+GM-CHN-0199,MEERA Iyer ,chennai,  Gold-Plan ,3
+GM-HYD-0200,Sana  joshi,Hyderabad,Basic Plan,3
+GM-CHN-0201,Meera Bose,Chennai,silver plan,1
+GM-PUN-0202,  pooja das,Pune,  Basic-Plan ,1
+GM-HYD-0203,  isha singh,Hyderabad,basic plan,3
+GM-CHN-0204,  kavya das,chennai,,1
+GM-CHN-0205,Aarav  singh, Chennai ,silver ,1
+GM-CHN-0206,Aarav Bose,Chennai,  Basic-Plan ,3
+GM-BLR-0207,Kavya  joshi,Bengaluru,basic plan,3
+GM-CHN-0208,Meera Das, Chennai ,basic plan,1
+GM-HYD-0209,  arjun joshi,Hyderabad, Silver ,1
+GM-HYD-0210,Sana  das,Hyderabad,gold,12
+GM-CHN-0211,KABIR Das ,Chennai, Basic ,6
+GM-BLR-0212,POOJA Joshi , Bangalore, Silver ,1
+GM-PUN-0213,FARHAN Nair ,PUNE ,Silver,12
+GM-CHN-0214,Aarav  khan, Chennai ,  Gold-Plan ,3
+GM-BLR-0215,DIYA Das , Bangalore,BASIC,3
+GM-HYD-0216,DIYA Patil ,Hyderabad,basic ,3
+GM-CHN-0217,Arjun Reddy,Chennai,gold,3
+GM-BLR-0218,  kavya khan,BENGALURU,basic ,1
+GM-BLR-0219,  meera reddy,bengaluru , Basic ,6
+GM-CHN-0220,SANA Nair ,chennai, Gold ,6
+GM-PUN-0221,Isha Khan,PUNE ,basic,6
+GM-BLR-0222,Nikhil  das, Bangalore, Gold ,3
+GM-BLR-0223,KAVYA Gupta , Bangalore,GOLD,1
+GM-CHN-0224,Meera Khan,chennai,basic plan,1
+GM-BLR-0225,Meera Reddy, Bangalore,basic,3
+GM-CHN-0226,KAVYA Khan ,chennai,silver,3
+GM-HYD-0227,Tara  das, HYDERABAD,BASIC,1
+GM-HYD-0228,SANA Patil , HYDERABAD,Gold Plan,6
+GM-PUN-0229,Farhan  shah,PUNE ,Silver,12
+GM-PUN-0230,Neha Singh,PUNE ,gold,3
+GM-PUN-0231,Isha Khan, pune,  Silver-Plan ,12
+GM-BLR-0232,SANA Khan ,Bengaluru,Basic Plan,1
+GM-HYD-0233,  sana menon,hyderabad ,SILVER,6
+GM-BLR-0234,Vikram Joshi,bengaluru ,basic plan,3
+GM-CHN-0235,POOJA Khan , Chennai ,BASIC,3
+GM-BLR-0236,  neha reddy,Bengaluru,silver ,3
+GM-PUN-0237,Diya  bose,PUNE ,  Silver-Plan ,1
+GM-PUN-0238,  nikhil joshi,PUNE ,silver ,6
+GM-CHN-0239,  pooja menon,chennai,Gold,3
+GM-HYD-0240,  nikhil shah, HYDERABAD,silver,3
+GM-HYD-0241,Farhan  nair,hyderabad ,gold ,1
+GM-PUN-0242,ISHA Gupta ,PUNE ,Silver,3
+GM-BLR-0243,Rohan  gupta, Bangalore,BASIC,6
+GM-PUN-0244,Rohan  khan, pune,Gold,1
+GM-CHN-0245,  imran shah,Chennai,basic,12
+GM-HYD-0246,  pooja nair,hyderabad ,Basic Plan,1
+GM-BLR-0247,TARA Joshi , Bangalore,silver ,1
+GM-HYD-0248,  isha das,hyderabad ,basic plan,3
+GM-PUN-0249,Aarav Joshi,Pune,BASIC,6
+GM-CHN-0250,POOJA Singh ,chennai,BASIC,6
+GM-BLR-0251,Kabir Singh, Bangalore, Silver ,3
+GM-PUN-0252,  imran gupta,Pune,SILVER,3
+GM-CHN-0253,FARHAN Joshi , Chennai ,basic plan,1
+GM-BLR-0254,  farhan bose,BENGALURU,  Gold-Plan ,1
+GM-HYD-0255,  nikhil nair,Hyderabad,basic,1
+GM-CHN-0256,ARJUN Das ,Chennai,silver ,3
+GM-HYD-0257,  sana patil,hyderabad , Silver ,1
+GM-CHN-0258,  neha gupta, Chennai ,Basic Plan,1
+GM-HYD-0259,DIYA Khan , HYDERABAD,silver plan,3
+GM-BLR-0260,NEHA Bose ,Bengaluru,basic plan,3
+GM-CHN-0261,Imran Shah, Chennai ,  Silver-Plan ,1
+GM-CHN-0262,Aarav Das,chennai,BASIC,6
+GM-BLR-0263,Nikhil Patil, Bangalore,silver,1
+GM-PUN-0264,  neha patil, pune,  Gold-Plan ,1
+GM-PUN-0265,Pooja  shah, pune,gold,1
+GM-CHN-0266,  sana joshi, Chennai ,basic ,12
