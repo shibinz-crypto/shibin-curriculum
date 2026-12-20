@@ -1,0 +1,12 @@
+{
+  "desk": "Pune arrivals",
+  "target_days": 2,
+  "heavy_limit_kg": 20,
+  "night_courier": false,
+  "courier_areas": [
+    "Pune",
+    "Satara",
+    "Lonavala"
+  ],
+  "holiday_note": null
+}

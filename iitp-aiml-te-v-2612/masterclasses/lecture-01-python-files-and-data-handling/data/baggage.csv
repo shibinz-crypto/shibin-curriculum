@@ -1,0 +1,121 @@
+bag_tag,from_city,remark,status,weight_kg,reported_on
+BG1001,Jaipur,Name tag missing,Delivered,2.0,2026-12-08
+BG1002,Delhi,"Torn tag, sent on next flight",Delayed,18.5,2026-12-16
+BG1003,Bengaluru,,Delivered,32.0,2026-11-30
+BG1004,Mumbai,,Delivered,16.5,2026-11-30
+BG1005,Delhi,"Black bag, red strap",Delayed,23.0,2026-12-19
+BG1006,Jaipur,,Delivered,16.5,2026-12-14
+BG1007,Chennai,Black backpack,Delivered,6.0,2026-12-02
+BG1008,Chennai,,Delayed,20.0,2026-12-19
+BG1009,Mumbai,,Delivered,20.0,2026-12-16
+BG1010,Bengaluru,Handle loose,Delivered,10.0,2026-12-01
+BG1011,Bengaluru,Black backpack,Delivered,7.5,2026-12-13
+BG1012,Delhi,,Delivered,19.5,2026-11-28
+BG1013,Bengaluru,Wheel broken,Collected,21.5,2026-12-17
+BG1014,Delhi,Black backpack,Collected,15.5,2026-12-08
+BG1015,Bengaluru,Black backpack,Delivered,13.0,2026-12-12
+BG1016,Mumbai,,Delivered,21.5,2026-12-14
+BG1017,Chennai,,Delayed,10.5,2026-12-19
+BG1018,Kolkata,"Lock open, owner informed",Delivered,8.5,2026-12-13
+BG1019,Jaipur,Wheel broken,Delivered,14.5,2026-12-18
+BG1020,Delhi,,Delayed,6.0,2026-12-19
+BG1021,Jaipur,,Delivered,12.0,2026-12-09
+BG1022,Delhi,Blue suitcase,Delivered,10.5,2026-12-17
+BG1023,Kolkata,Wheel broken,Delayed,14.0,2026-12-16
+BG1024,Mumbai,Blue suitcase,Delayed,23.0,2026-12-18
+BG1025,Delhi,,Delivered,11.0,2026-12-10
+BG1026,Jaipur,Black backpack,Delivered,7.5,2026-12-04
+BG1027,Delhi,Name tag missing,Delayed,12.0,2026-12-16
+BG1028,Kolkata,,Delivered,18.0,2026-12-02
+BG1029,Kolkata,,Delivered,20.0,2026-12-10
+BG1030,Mumbai,"Torn tag, sent on next flight",Collected,21.0,2026-12-13
+BG1031,Jaipur,"Black bag, red strap",Collected,21.5,2026-12-11
+BG1032,Bengaluru,"Left behind, loaded later",Delivered,11.0,2026-12-10
+BG1033,Chennai,Name tag missing,Delayed,10.0,2026-12-16
+BG1034,Bengaluru,Wheel broken,Delivered,17.5,2026-12-01
+BG1035,Delhi,Wheel broken,Delayed,9.0,2026-12-18
+BG1036,Bengaluru,,Collected,9.0,2026-12-10
+BG1037,Mumbai,Wheel broken,Delivered,22.5,2026-12-11
+BG1038,Kolkata,,Delivered,7.5,2026-12-02
+BG1039,Delhi,Name tag missing,Delayed,22.5,2026-12-14
+BG1040,Kolkata,Name tag missing,Delivered,24.0,2026-12-16
+BG1041,Delhi,Wheel broken,Collected,13.0,2026-12-16
+BG1042,Bengaluru,Wheel broken,Delivered,15.0,2026-12-14
+BG1043,Chennai,,Delivered,15.5,2026-12-15
+BG1044,Chennai,Blue suitcase,Delivered,16.5,2026-12-05
+BG1045,Chennai,Blue suitcase,Delivered,6.5,2026-12-03
+BG1046,Bengaluru,Blue suitcase,Delivered,23.5,2026-11-28
+BG1047,Bengaluru,Blue suitcase,Delivered,20.5,2026-12-04
+BG1048,Bengaluru,"Wet cover, contents dry",Delivered,6.5,2026-12-05
+BG1049,Bengaluru,Name tag missing,Delayed,21.5,2026-12-17
+BG1050,Bengaluru,,Delivered,9.5,2026-12-11
+BG1051,Jaipur,,Delayed,16.0,2026-12-18
+BG1052,Bengaluru,Black backpack,Delivered,21.0,2026-12-06
+BG1053,Mumbai,"Torn tag, sent on next flight",Delayed,11.0,2026-12-19
+BG1054,Jaipur,Handle loose,Delayed,22.0,2026-12-19
+BG1055,Kolkata,Blue suitcase,Delivered,7.0,2026-12-11
+BG1056,Chennai,"Left behind, loaded later",Delivered,12.0,2026-12-01
+BG1057,Bengaluru,"Lock open, owner informed",Delivered,18.0,2026-12-06
+BG1058,Delhi,,Delivered,23.5,2026-12-17
+BG1059,Bengaluru,Handle loose,Delayed,16.0,2026-12-19
+BG1060,Bengaluru,Wheel broken,Delivered,24.0,2026-11-30
+BG1061,Chennai,"Wet cover, contents dry",Delayed,17.0,2026-12-19
+BG1062,Jaipur,,Delayed,19.0,2026-12-19
+BG1063,Bengaluru,,Delivered,14.5,2026-12-09
+BG1064,Bengaluru,Blue suitcase,Delayed,19.5,2026-12-18
+BG1065,Kolkata,"Lock open, owner informed",Delivered,6.0,2026-12-03
+BG1066,Bengaluru,,Delivered,13.5,2026-12-16
+BG1067,Jaipur,,Delayed,21.5,2026-12-15
+BG1068,Jaipur,"Black bag, red strap",Delayed,13.5,2026-12-19
+BG1069,Kolkata,Blue suitcase,Delivered,16.5,2026-12-11
+BG1070,Delhi,,Delivered,18.0,2026-12-13
+BG1071,Mumbai,,Delayed,17.0,2026-12-18
+BG1072,Kolkata,Black backpack,Delivered,16.0,2026-12-06
+BG1073,Mumbai,"Left behind, loaded later",Delivered,14.5,2026-12-09
+BG1074,Delhi,Blue suitcase,Delayed,9.0,2026-12-19
+BG1075,Mumbai,Handle loose,Delayed,7.0,2026-12-19
+BG1076,Kolkata,,Collected,16.0,2026-12-10
+BG1077,Mumbai,,Delivered,17.5,2026-12-17
+BG1078,Kolkata,,Delivered,19.5,2026-12-17
+BG1079,Delhi,"Lock open, owner informed",Delivered,19.5,2026-12-10
+BG1080,Delhi,Handle loose,Delayed,12.5,2026-12-15
+BG1081,Chennai,,Collected,22.5,2026-12-02
+BG1082,Bengaluru,Blue suitcase,Delivered,23.5,2026-12-08
+BG1083,Mumbai,,Delivered,15.5,2026-12-18
+BG1084,Delhi,,Delivered,16.0,2026-12-04
+BG1085,Mumbai,Black backpack,Delivered,16.0,2026-12-05
+BG1086,Kolkata,,Delivered,8.0,2026-12-05
+BG1087,Delhi,"Wet cover, contents dry",Delayed,19.5,2026-12-15
+BG1088,Kolkata,Black backpack,Delivered,10.5,2026-12-08
+BG1089,Bengaluru,Handle loose,Delayed,6.0,2026-12-18
+BG1090,Mumbai,,Collected,18.0,2026-12-04
+BG1091,Bengaluru,,Delivered,24.0,2026-12-18
+BG1092,Jaipur,Name tag missing,Delivered,8.5,2026-12-15
+BG1093,Jaipur,,Delivered,20.5,2026-12-15
+BG1094,Chennai,,Delivered,6.5,2026-12-15
+BG1095,Chennai,Black backpack,Delivered,10.5,2026-12-09
+BG1096,Kolkata,Black backpack,Delivered,10.0,2026-12-01
+BG1097,Delhi,Black backpack,Delivered,13.0,2026-12-01
+BG1098,Jaipur,Blue suitcase,Collected,16.0,2026-11-28
+BG1099,Chennai,Handle loose,Collected,21.5,2026-12-16
+BG1100,Chennai,Name tag missing,Delivered,23.0,2026-12-12
+BG1101,Jaipur,Blue suitcase,Delivered,20.0,2026-12-13
+BG1102,Chennai,,Delayed,9.5,2026-12-14
+BG1103,Delhi,Name tag missing,Delayed,9.0,2026-12-17
+BG1104,Bengaluru,,Collected,21.5,2026-12-08
+BG1105,Delhi,Name tag missing,Delivered,12.0,2026-12-07
+BG1106,Mumbai,Blue suitcase,Delivered,11.5,2026-12-09
+BG1107,Kolkata,,Collected,19.5,2026-12-07
+BG1108,Mumbai,"Torn tag, sent on next flight",Delayed,13.0,2026-12-14
+BG1109,Delhi,,Delivered,15.5,2026-12-14
+BG1110,Kolkata,"Black bag, red strap",Delivered,15.5,2026-12-18
+BG1111,Jaipur,Handle loose,Delivered,15.0,2026-12-06
+BG1112,Mumbai,Blue suitcase,Collected,21.5,2026-12-16
+BG1113,Jaipur,,Delivered,23.5,2026-11-28
+BG1114,Chennai,Name tag missing,Delivered,23.0,2026-12-09
+BG1115,Delhi,,Delayed,17.0,2026-12-17
+BG1116,Bengaluru,,Delayed,23.5,2026-12-19
+BG1117,Chennai,,Delivered,12.5,2026-12-03
+BG1118,Delhi,Black backpack,Collected,6.0,2026-12-17
+BG1119,Jaipur,Wheel broken,Delivered,22.5,2026-12-08
+BG1120,Kolkata,Blue suitcase,Collected,22.0,2026-12-06
