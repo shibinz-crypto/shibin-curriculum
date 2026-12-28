@@ -1,0 +1,121 @@
+order_id,reseller,item,price,qty
+RD-1001,Farah,kurti set,349,1
+RD-1002,Gopal,steel bottle,220,2
+RD-1003,Heena,bedsheet,599,1
+RD-1004,Irfan,kitchen mat,250,2
+RD-1005,Jaya,phone cover,120,5
+RD-1006,Kiran,hair clips,45,4
+RD-1007,Neelam,tote bag,325,2
+RD-1008,Neelam,earrings,85,2
+RD-1009,Mohan,tote bag,275,1
+RD-1010,Neelam,phone cover,120,1
+RD-1011,Omkar,kitchen mat,250,2
+RD-1012,Lata,night lamp,399,2
+RD-1013,Farah,tote bag,275,2
+RD-1014,Farah,dupatta,199,1
+RD-1015,Farah,kitchen mat,250,2
+RD-1016,Omkar,tote bag,325,2
+RD-1017,Jaya,kitchen mat,250,3
+RD-1018,Neelam,cushion cover,125,4
+RD-1019,Gopal,tote bag,275,3
+RD-1020,Neelam,tote bag,325,2
+RD-1021,Irfan,steel bottle,250,1
+RD-1022,Gopal,dupatta,249,1
+RD-1023,Gopal,earrings,85,4
+RD-1024,Farah,phone cover,99,1
+RD-1025,Irfan,night lamp,399,1
+RD-1026,Ravi,kurti set,399,2
+RD-1027,Omkar,saree,890,1
+RD-1028,Jaya,night lamp,399,3
+RD-1029,Kiran,hair clips,45,3
+RD-1030,Heena,kurti set,399,1
+RD-1031,Farah,kitchen mat,250,1
+RD-1032,Pallavi,tote bag,325,1
+RD-1033,Neelam,dupatta,199,2
+RD-1034,Pallavi,kitchen mat,250,2
+RD-1035,Lata,saree,780,2
+RD-1036,Omkar,kitchen mat,250,1
+RD-1037,Heena,phone cover,120,2
+RD-1038,Omkar,saree,999,3
+RD-1039,Irfan,steel bottle,220,1
+RD-1040,Omkar,tote bag,325,1
+RD-1041,Gopal,hair clips,60,4
+RD-1042,Omkar,steel bottle,220,1
+RD-1043,Omkar,night lamp,399,1
+RD-1044,Mohan,hair clips,60,5
+RD-1045,Omkar,bedsheet,699,2
+RD-1046,Pallavi,bedsheet,649,1
+RD-1047,Omkar,bedsheet,649,1
+RD-1048,Ravi,kitchen mat,250,1
+RD-1049,Lata,night lamp,399,3
+RD-1050,Ravi,hair clips,45,40
+RD-1051,Farah,tote bag,275,2
+RD-1052,Neelam,steel bottle,220,1
+RD-1053,Ravi,phone cover,120,6
+RD-1054,Lata,wall clock,499,1
+RD-1055,Omkar,saree,890,2
+RD-1056,Heena,tote bag,325,2
+RD-1057,Mohan,steel bottle,220,1
+RD-1058,Irfan,dupatta,199,1
+RD-1059,Jaya,kitchen mat,250,1
+RD-1060,Mohan,bedsheet,599,1
+RD-1061,Farah,saree,890,1
+RD-1062,Kiran,kurti set,349,1
+RD-1063,Kiran,dupatta,199,1
+RD-1064,Pallavi,bedsheet,649,1
+RD-1065,Pallavi,hair clips,45,1
+RD-1066,Farah,dupatta,199,2
+RD-1067,Ravi,kurti set,399,1
+RD-1068,Omkar,phone cover,120,1
+RD-1069,Gopal,night lamp,399,2
+RD-1070,Gopal,phone cover,99,2
+RD-1071,Kiran,steel bottle,250,2
+RD-1072,Ravi,kurti set,449,3
+RD-1073,Gopal,bedsheet,649,1
+RD-1074,Lata,night lamp,450,1
+RD-1075,Farah,kurti set,399,2
+RD-1076,Mohan,lunch box,167,3
+RD-1077,Lata,earrings,160,4
+RD-1078,Lata,saree,999,6
+RD-1079,Gopal,earrings,85,5
+RD-1080,Gopal,steel bottle,220,3
+RD-1081,Kiran,phone cover,99,6
+RD-1082,Omkar,saree,999,3
+RD-1083,Neelam,tote bag,325,2
+RD-1084,Omkar,steel bottle,220,1
+RD-1085,Irfan,steel bottle,250,1
+RD-1086,Pallavi,steel bottle,250,2
+RD-1087,Kiran,tote bag,325,1
+RD-1088,Omkar,phone cover,120,6
+RD-1089,Pallavi,kitchen mat,250,1
+RD-1090,Kiran,tote bag,325,1
+RD-1091,Irfan,saree,999,1
+RD-1092,Irfan,night lamp,450,1
+RD-1093,Kiran,saree,780,2
+RD-1094,Mohan,kitchen mat,250,1
+RD-1095,Gopal,hair clips,45,6
+RD-1096,Mohan,phone cover,120,1
+RD-1097,Lata,tote bag,325,1
+RD-1098,Mohan,saree,999,2
+RD-1099,Omkar,night lamp,450,3
+RD-1100,Farah,tote bag,325,1
+RD-1101,Pallavi,phone cover,149,1
+RD-1102,Jaya,phone cover,149,3
+RD-1103,Heena,night lamp,399,3
+RD-1104,Farah,saree,890,1
+RD-1105,Heena,phone cover,120,8
+RD-1106,Mohan,kurti set,449,1
+RD-1107,Pallavi,steel bottle,250,1
+RD-1108,Jaya,kitchen mat,250,2
+RD-1109,Mohan,bedsheet,699,1
+RD-1110,Irfan,dupatta,199,1
+RD-1111,Ravi,phone cover,99,5
+RD-1112,Ravi,dupatta,199,2
+RD-1113,Ravi,kitchen mat,250,2
+RD-1114,Mohan,saree,780,2
+RD-1115,Neelam,kitchen mat,250,2
+RD-1116,Kiran,earrings,160,5
+RD-1117,Irfan,tote bag,325,3
+RD-1118,Irfan,steel bottle,220,1
+RD-1119,Neelam,saree,780,1
+RD-1120,Farah,hair clips,60,6
