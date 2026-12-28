@@ -1,0 +1,121 @@
+order_id,store,category,order_date,status,amount,rating,coupon_code,customer_id
+7001,Indiranagar,Beverages,2026-12-01,Delivered,221,5,,C123
+7002,Indiranagar,Personal Care,2026-12-01,Delivered,591,,,C106
+7003,Koregaon Park,Snacks,2026-12-01,Cancelled,128,,,C151
+7004,Koregaon Park,Dairy and Eggs,2026-12-01,Delivered,189,,FREEDEL,C138
+7005,Saket,Household,2026-12-01,Delivered,1362,4,,C144
+7006,Gachibowli,Fruits and Vegetables,2026-12-02,Delivered,341,3,FREEDEL,C159
+7007,Indiranagar,Beverages,2026-12-02,Delivered,616,5,FREEDEL,C121
+7008,Koregaon Park,Dairy and Eggs,2026-12-02,Delivered,230,,FIRST50,C141
+7009,Gachibowli,Dairy and Eggs,2026-12-03,Cancelled,261,,,C159
+7010,Gachibowli,Personal Care,2026-12-03,Delivered,804,4,FIRST50,C133
+7011,Gachibowli,Snacks,2026-12-03,Delivered,429,4,,C166
+7012,Indiranagar,Beverages,2026-12-03,Delivered,345,5,,C111
+7013,Powai,Personal Care,2026-12-03,Delivered,921,1,,C142
+7014,Powai,Dairy and Eggs,2026-12-03,Delivered,169,3,,C156
+7015,Powai,Household,2026-12-03,Delivered,1243,5,,C105
+7016,Saket,Household,2026-12-03,Delivered,431,,,C138
+7017,Gachibowli,Household,2026-12-04,Delivered,667,4,WEEKEND10,C155
+7018,Indiranagar,Household,2026-12-04,Delivered,925,5,,C153
+7019,Indiranagar,Beverages,2026-12-04,Delivered,426,,,C153
+7020,Powai,Snacks,2026-12-04,Delivered,246,3,WEEKEND10,C153
+7021,Powai,Beverages,2026-12-04,Delivered,397,,,C125
+7022,Saket,Fruits and Vegetables,2026-12-04,Delivered,273,4,,C131
+7023,Gachibowli,Personal Care,2026-12-05,Cancelled,223,,,C114
+7024,Koregaon Park,Beverages,2026-12-05,Delivered,130,,,C159
+7025,Powai,Snacks,2026-12-05,Delivered,400,3,,C124
+7026,Powai,Personal Care,2026-12-05,Delivered,698,,,C128
+7027,Powai,Fruits and Vegetables,2026-12-05,Delivered,101,3,WEEKEND10,C116
+7028,Gachibowli,Household,2026-12-06,Delivered,345,,FREEDEL,C146
+7029,Gachibowli,Household,2026-12-06,Delivered,1120,,FREEDEL,C169
+7030,Indiranagar,Snacks,2026-12-06,Delivered,491,5,WEEKEND10,C107
+7031,Koregaon Park,Personal Care,2026-12-06,Delivered,678,3,,C110
+7032,Koregaon Park,Snacks,2026-12-06,Delivered,235,3,FIRST50,C112
+7033,Koregaon Park,Personal Care,2026-12-06,Delivered,516,3,FREEDEL,C147
+7034,Saket,Beverages,2026-12-06,Delivered,347,1,,C148
+7035,Saket,Dairy and Eggs,2026-12-06,Delivered,161,,FIRST50,C124
+7036,Gachibowli,Dairy and Eggs,2026-12-07,Delivered,249,,,C165
+7037,Gachibowli,Fruits and Vegetables,2026-12-07,Delivered,331,3,,C115
+7038,Indiranagar,Dairy and Eggs,2026-12-07,Delivered,273,4,FREEDEL,C150
+7039,Indiranagar,Snacks,2026-12-07,Delivered,515,5,,C134
+7040,Indiranagar,Beverages,2026-12-07,Delivered,165,4,WEEKEND10,C145
+7041,Koregaon Park,Household,2026-12-07,Cancelled,240,,,C154
+7042,Powai,Dairy and Eggs,2026-12-07,Cancelled,211,,WEEKEND10,C102
+7043,Gachibowli,Beverages,2026-12-08,Delivered,81,5,,C127
+7044,Indiranagar,Beverages,2026-12-08,Delivered,322,5,,C112
+7045,Indiranagar,Dairy and Eggs,2026-12-08,Delivered,185,5,FIRST50,C120
+7046,Koregaon Park,Fruits and Vegetables,2026-12-08,Delivered,141,5,,C133
+7047,Powai,Beverages,2026-12-08,Delivered,256,,FREEDEL,C150
+7048,Powai,Dairy and Eggs,2026-12-08,Delivered,256,3,,C151
+7049,Indiranagar,Beverages,2026-12-09,Delivered,435,4,,C106
+7050,Indiranagar,Fruits and Vegetables,2026-12-09,Delivered,248,3,,C147
+7051,Indiranagar,Fruits and Vegetables,2026-12-09,Delivered,91,5,WEEKEND10,C127
+7052,Koregaon Park,Household,2026-12-09,Delivered,824,3,FREEDEL,C117
+7053,Gachibowli,Beverages,2026-12-10,Delivered,343,5,,C136
+7054,Gachibowli,Snacks,2026-12-11,Delivered,42,,,C167
+7055,Powai,Snacks,2026-12-11,Cancelled,511,,,C127
+7056,Powai,Snacks,2026-12-11,Delivered,440,,,C166
+7057,Powai,Beverages,2026-12-11,Delivered,491,4,,C159
+7058,Saket,Dairy and Eggs,2026-12-11,Cancelled,364,,WEEKEND10,C120
+7059,Gachibowli,Fruits and Vegetables,2026-12-12,Delivered,134,3,FIRST50,C169
+7060,Indiranagar,Snacks,2026-12-12,Delivered,210,5,,C157
+7061,Powai,Personal Care,2026-12-12,Cancelled,202,,,C105
+7062,Powai,Snacks,2026-12-12,Delivered,97,4,,C138
+7063,Saket,Dairy and Eggs,2026-12-12,Delivered,363,3,,C148
+7064,Gachibowli,Dairy and Eggs,2026-12-13,Delivered,352,4,FIRST50,C141
+7065,Gachibowli,Household,2026-12-13,Cancelled,635,,,C116
+7066,Gachibowli,Snacks,2026-12-13,Delivered,185,3,,C155
+7067,Indiranagar,Snacks,2026-12-13,Delivered,388,,WEEKEND10,C126
+7068,Koregaon Park,Personal Care,2026-12-13,Delivered,848,,FIRST50,C121
+7069,Indiranagar,Snacks,2026-12-14,Delivered,440,,,C161
+7070,Indiranagar,Household,2026-12-14,Delivered,1031,,,C157
+7071,Indiranagar,Personal Care,2026-12-14,Delivered,351,4,,C138
+7072,Koregaon Park,Snacks,2026-12-14,Delivered,192,5,,C118
+7073,Powai,Household,2026-12-14,Delivered,916,5,,C119
+7074,Gachibowli,Dairy and Eggs,2026-12-15,Delivered,305,5,,C112
+7075,Indiranagar,Household,2026-12-15,Delivered,1043,2,FIRST50,C134
+7076,Koregaon Park,Personal Care,2026-12-15,Delivered,263,5,,C112
+7077,Powai,Beverages,2026-12-15,Delivered,272,,FIRST50,C128
+7078,Saket,Beverages,2026-12-15,Delivered,130,,,C128
+7079,Gachibowli,Fruits and Vegetables,2026-12-16,Cancelled,366,,FIRST50,C158
+7080,Koregaon Park,Household,2026-12-16,Delivered,873,,,C146
+7081,Powai,Beverages,2026-12-16,Cancelled,433,,,C132
+7082,Powai,Personal Care,2026-12-16,Delivered,900,3,WEEKEND10,C123
+7083,Gachibowli,Dairy and Eggs,2026-12-17,Delivered,140,4,,C157
+7084,Gachibowli,Dairy and Eggs,2026-12-17,Delivered,252,,,C138
+7085,Indiranagar,Household,2026-12-17,Delivered,542,5,,C117
+7086,Indiranagar,Dairy and Eggs,2026-12-17,Cancelled,245,,,C132
+7087,Indiranagar,Personal Care,2026-12-17,Delivered,735,5,FIRST50,C150
+7088,Indiranagar,Personal Care,2026-12-17,Delivered,739,4,FIRST50,C131
+7089,Powai,Fruits and Vegetables,2026-12-17,Delivered,198,3,,C165
+7090,Koregaon Park,Snacks,2026-12-18,Delivered,252,4,WEEKEND10,C149
+7091,Powai,Snacks,2026-12-18,Delivered,417,4,WEEKEND10,C155
+7092,Gachibowli,Fruits and Vegetables,2026-12-19,Delivered,261,4,,C167
+7093,Gachibowli,Personal Care,2026-12-19,Delivered,739,5,WEEKEND10,C119
+7094,Koregaon Park,Personal Care,2026-12-19,Delivered,238,4,,C120
+7095,Koregaon Park,Personal Care,2026-12-19,Delivered,916,4,FIRST50,C137
+7096,Powai,Snacks,2026-12-19,Delivered,130,2,,C105
+7097,Powai,Beverages,2026-12-19,Delivered,419,4,,C116
+7098,Gachibowli,Personal Care,2026-12-20,Cancelled,938,,WEEKEND10,C151
+7099,Gachibowli,Dairy and Eggs,2026-12-20,Delivered,265,5,,C130
+7100,Powai,Dairy and Eggs,2026-12-20,Delivered,252,3,WEEKEND10,C103
+7101,Powai,Beverages,2026-12-20,Delivered,279,3,,C170
+7102,Saket,Fruits and Vegetables,2026-12-20,Delivered,250,3,,C170
+7103,Gachibowli,Personal Care,2026-12-22,Delivered,405,5,,C157
+7104,Indiranagar,Snacks,2026-12-22,Delivered,445,,,C132
+7105,Indiranagar,Personal Care,2026-12-22,Delivered,221,,,C134
+7106,Indiranagar,Snacks,2026-12-22,Delivered,251,,FIRST50,C127
+7107,Powai,Household,2026-12-22,Delivered,358,,,C170
+7108,Powai,Dairy and Eggs,2026-12-22,Delivered,59,,,C101
+7109,Indiranagar,Snacks,2026-12-23,Delivered,207,4,WEEKEND10,C140
+7110,Indiranagar,Fruits and Vegetables,2026-12-23,Delivered,225,4,,C129
+7111,Koregaon Park,Fruits and Vegetables,2026-12-23,Delivered,247,,,C152
+7112,Indiranagar,Household,2026-12-24,Delivered,1043,,,C118
+7113,Indiranagar,Personal Care,2026-12-24,Delivered,355,5,FREEDEL,C111
+7114,Indiranagar,Personal Care,2026-12-25,Delivered,874,4,FREEDEL,C146
+7115,Koregaon Park,Snacks,2026-12-25,Cancelled,446,,,C150
+7116,Indiranagar,Beverages,2026-12-26,Delivered,528,5,,C169
+7117,Koregaon Park,Beverages,2026-12-26,Delivered,501,,,C130
+7118,Koregaon Park,Household,2026-12-26,Cancelled,1041,,,C108
+7119,Powai,Snacks,2026-12-26,Delivered,398,,,C118
+7120,Powai,Beverages,2026-12-26,Delivered,53,4,WEEKEND10,C140
